@@ -1,0 +1,15 @@
+2026-12-04 04:39:21,138 - INFO - Found credentials from IAM Role: EC2-CloudFileStorage-Role
+2026-12-04 04:39:21,213 - INFO - S3 File Manager application started
+2026-12-04 04:39:35,725 - INFO - File uploaded successfully: test.txt
+2026-12-04 04:39:45,374 - INFO - S3 bucket files listed successfully
+2026-12-04 04:39:55,959 - INFO - File downloaded successfully: test.txt
+2026-12-04 04:39:59,065 - INFO - S3 File Manager application stopped
+2026-12-04 04:43:25,400 - INFO - Found credentials from IAM Role: EC2-CloudFileStorage-Role
+2026-12-04 04:43:25,476 - INFO - S3 File Manager application started
+2026-12-04 04:43:50,333 - INFO - File uploaded successfully: test.txt
+2026-12-04 04:43:56,619 - INFO - File downloaded successfully: test.txt
+2026-12-04 04:43:58,126 - INFO - S3 bucket files listed successfully
+2026-12-04 04:44:15,752 - INFO - Metadata retrieved successfully: test.txt
+2026-12-04 04:44:28,767 - INFO - Metadata retrieved successfully: index.html
+2026-12-04 04:44:40,471 - INFO - Metadata retrieved successfully: index.html
+2026-12-04 04:44:42,166 - INFO - S3 File Manager application stopped
